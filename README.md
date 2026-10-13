@@ -17,7 +17,7 @@ that continuously trains, deploys, monitors, and optimizes these neural receptio
 ```layout
 
 ┌────────────────────────────────────────────────────────────────────────┐
-│                        AI-ASSISTED MLOPS ENGINE                        │
+│        (DATA DRIVEN CLOUD COMPUTE)AI-ASSISTED MLOPS ENGINE             │
 │ ┌──────────────┐   ┌────────────────┐   ┌──────────────┐   ┌─────────┐ │
 │ │  DataOps     ├──►│ RLOps / FedOps ├──►│ Model Store  ├──►│ Monitor │ │
 │ │  Telemetry   │   │ Training Core  │   │ & Versioning │   │  & XAI  │ │
@@ -26,27 +26,29 @@ that continuously trains, deploys, monitors, and optimizes these neural receptio
          │ Telemetry Data                        │ Model Weights  │ Inference
          │ (CSI, KPIs, IQ)                       ▼ (Updates)      │ Drift Logs
 ┌────────┴────────────────────────────────────────────────────────┴──────┐
-│                  6G UPLINK CoMP EXECUTION FABRIC                       │
+│                  6G UPLINK CoMP EXECUTION RADIO FABRIC                 │
 │                                                                        │
-│                    ┌───────────────────────────────┐                   │
-│                    │ Centralized Unit (gNB-CU)     │                   │
-│                    │  • Spatial Joint Equalization │                   │
-│                    │  • Global Context Decoding    │                   │
-│                    └───────────────▲───────────────┘                   │
+│                 ┌───────────────────────────------------────┐          │
+│                 │ Centralized Unit (gNB-CU)                 │          │
+│                 │  • Spatial Joint Transformer Equalization │          │
+│                 │  • Global Context Decoding(Neural Map)    │          │
+│                 └───────────────▲───────────────------------┘          │
 │                                    │ Fronthaul Link                    │
-│                 ┌──────────────────┴──────────────────┐                │
-│                 │                                     │                │
-│        ┌────────┴────────┐                   ┌────────┴────────┐       │
-│        │ Distributed Unit│                   │ Distributed Unit│       │
-│        │ (gNB-DU) Cell A │                   │ (gNB-DU) Cell B │       │
-│        │ • Neural Rx     │                   │ • Neural Rx     │       │
-│        │ • Local Demap   │                   │ • Local Demap   │       │
-│        └────────▲────────┘                   └────────▲────────┘       │
-│                 │                                     │                │
-└─────────────────┼─────────────────────────────────────┼────────────────┘
-                  │             RF Uplink Signals       │
-                  └───────────────────────┬─────────────┘
-                                   ┌──────┴──────┐
-                                   │  6G Device  │
-                                   └─────────────┘
+│                 ┌──────────────────┴─────────────────---─┐             │
+│                 │                                        │             │
+│        ┌────────┴───────────┐                   ┌────────┴────---────┐ │
+│        │ Distributed Unit   │                   │ Distributed Unit   │ │
+│        │ (gNB-DU) Cell A    │                   │ (gNB-DU) Cell B    │ │
+│        │ • Neural Rx        │                   │ • Neural Rx        │ │
+│        │ • Soft/Local Demap │                   │ • Soft/Local Demap │ │
+│        └────────▲───────-───┘                   └────────▲───────────┘ │
+│                 │                                        │             │
+└─────────────────┼─────────────────────────────────────---┼─────────────┘
+                  │    RF Uplink Signals(OTA Interface)    │
+                  └───────────────────────┬──────────---───┘
+                                   ┌──────┴──────---┐
+                                   │ 6G UE/Device   │
+                                   | > Joint AI     |
+                                   | > Mod/Meas Req |  
+                                   └─────────────---┘
 ```
