@@ -4,7 +4,7 @@ This document delivers a detailed technical design and operational specification
 
 ---
 
-## 1. System Architecture Blueprint
+## 1. System Architecture Blueprint (Draft)
 
 ```
                       +------------------------------------------+
@@ -16,7 +16,7 @@ This document delivers a detailed technical design and operational specification
                                            |               |
                       +----------------────v---------------+-----+
                       |         Intelligent Radio Fabric         |
-                      |   [Distributed Units & Central Units]   |
+                      |   [Distributed Units & Central Units]    |
                       +----------+--------------------+----------+
                                  |                    |
                        Cell A    |                    |   Cell B
@@ -26,6 +26,7 @@ This document delivers a detailed technical design and operational specification
                            +-----+-----+        +-----+-----+
                                  |                    |
                                  +---------+----------+
+                                           ^
                                            |
                                       6G UE Uplink
 ```
