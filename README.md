@@ -1,2 +1,50 @@
 # AI-Assisted-6G_CR_Uplink-CoMP-thpt-and-perf
 Reserach for increasing throughput fo cell-edge UEs loosing outer cell coverage and triggering uplink CoMP reception/transmission
+
+## Additional Measuring and Demodulation can be improved via offloading UEs from measured low RSRP Cooperating cells
+details will be published with algorithm while more understanding percieved.
+
+## Draft Layout/outline (WIP)
+
+1. Conceptual Architecture Overview
+
+Traditional 5G CoMP suffers from severe backhaul/fronthaul overhead and prohibitive processing latencies when performing joint reception at the central unit. 
+In 6G, the Physical Layer (PHY) processing chain is replaced by distributed neural networks. AI-Assisted MLOps functions as an autonomous control plane loop 
+that continuously trains, deploys, monitors, and optimizes these neural reception weights based on real-time channel conditions and hardware impairments.
+
+```layout
+
+┌────────────────────────────────────────────────────────────────────────┐
+│                        AI-ASSISTED MLOPS ENGINE                        │
+│ ┌──────────────┐   ┌────────────────┐   ┌──────────────┐   ┌─────────┐ │
+│ │  DataOps     ├──►│ RLOps / FedOps ├──►│ Model Store  ├──►│ Monitor │ │
+│ │  Telemetry   │   │ Training Core  │   │ & Versioning │   │  & XAI  │ │
+│ └──────▲───────┘   └────────────────┘   └──────┬───────┘   └────▲────┘ │
+└────────┼───────────────────────────────────────┼────────────────┼──────┘
+         │ Telemetry Data                        │ Model Weights  │ Inference
+         │ (CSI, KPIs, IQ)                       ▼ (Updates)      │ Drift Logs
+┌────────┴────────────────────────────────────────────────────────┴──────┐
+│                  6G UPLINK CoMP EXECUTION FABRIC                       │
+│                                                                        │
+│                    ┌───────────────────────────────┐                   │
+│                    │ Centralized Unit (gNB-CU)     │                   │
+│                    │  • Spatial Joint Equalization │                   │
+│                    │  • Global Context Decoding    │                   │
+│                    └───────────────▲───────────────┘                   │
+│                                    │ Fronthaul Link                    │
+│                 ┌──────────────────┴──────────────────┐                │
+│                 │                                     │                │
+│        ┌────────┴────────┐                   ┌────────┴────────┐       │
+│        │ Distributed Unit│                   │ Distributed Unit│       │
+│        │ (gNB-DU) Cell A │                   │ (gNB-DU) Cell B │       │
+│        │ • Neural Rx     │                   │ • Neural Rx     │       │
+│        │ • Local Demap   │                   │ • Local Demap   │       │
+│        └────────▲────────┘                   └────────▲────────┘       │
+│                 │                                     │                │
+└─────────────────┼─────────────────────────────────────┼────────────────┘
+                  │             RF Uplink Signals       │
+                  └───────────────────────┬─────────────┘
+                                   ┌──────┴──────┐
+                                   │  6G Device  │
+                                   └─────────────┘
+```
