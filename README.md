@@ -1,4 +1,4 @@
-# AI-Assisted-6G_CR_Uplink-CoMP-thpt-and-perf
+# AI Assisted ML Ops for 6G_CR Uplink-CoMP thpt and perf enhance (6G Neural receiver) - NO MRSS. 
 Reserach for increasing throughput fo cell-edge UEs loosing outer cell coverage and triggering uplink CoMP reception/transmission
 
 ## Additional Measuring and Demodulation can be improved via offloading UEs from measured low RSRP Cooperating cells
@@ -6,7 +6,7 @@ details will be published with algorithm while more understanding percieved.
 
 ## Draft Layout/outline (WIP)
 
-1. Conceptual Architecture Overview
+**Conceptual Architecture Overview**
 
 Traditional 5G CoMP suffers from severe backhaul/fronthaul overhead and prohibitive processing latencies when performing joint reception at the central unit. 
 In 6G, the Physical Layer (PHY) processing chain is replaced by distributed neural networks. AI-Assisted MLOps functions as an autonomous control plane loop 
