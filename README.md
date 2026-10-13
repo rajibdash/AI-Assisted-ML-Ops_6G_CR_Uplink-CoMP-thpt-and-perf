@@ -32,7 +32,7 @@ that continuously trains, deploys, monitors, and optimizes these neural receptio
 │                 │ Centralized Unit (gNB-CU)                 │          │
 │                 │  • Spatial Joint Transformer Equalization │          │
 │                 │  • Global Context Decoding(Neural Map)    │          │
-│                 └───────────────▲───────────────------------┘          │
+│                 └──────────────---─▲───────────────---------┘          │
 │                                    │ Fronthaul Link                    │
 │                 ┌──────────────────┴─────────────────---─┐             │
 │                 │                                        │             │
